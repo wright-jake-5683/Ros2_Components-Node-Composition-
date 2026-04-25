@@ -1,0 +1,67 @@
+[0.170s] Invoking command in '/home/user/ros2_ws/build/my_components': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/my_components -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/my_components
+[8.091s] -- The C compiler identification is GNU 11.2.0
+[11.415s] -- The CXX compiler identification is GNU 11.2.0
+[11.435s] -- Detecting C compiler ABI info
+[11.869s] -- Detecting C compiler ABI info - done
+[11.876s] -- Check for working C compiler: /usr/bin/cc - skipped
+[11.877s] -- Detecting C compile features
+[11.879s] -- Detecting C compile features - done
+[11.889s] -- Detecting CXX compiler ABI info
+[12.175s] -- Detecting CXX compiler ABI info - done
+[12.185s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[12.185s] -- Detecting CXX compile features
+[12.187s] -- Detecting CXX compile features - done
+[12.197s] -- Found ament_cmake: 1.3.2 (/opt/ros/humble/share/ament_cmake/cmake)
+[12.464s] -- Found Python3: /usr/bin/python3.10 (found version "3.10.6") found components: Interpreter 
+[12.797s] -- Found rclcpp: 16.0.1 (/opt/ros/humble/share/rclcpp/cmake)
+[13.143s] -- Found rosidl_generator_c: 3.1.3 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[13.163s] -- Found rosidl_adapter: 3.1.3 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[13.272s] -- Found rosidl_generator_cpp: 3.1.3 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[13.313s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[13.378s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[13.783s] -- Found rmw_implementation_cmake: 6.1.0 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[13.793s] -- Found rmw_fastrtps_cpp: 6.2.1 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[14.738s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[14.794s] -- Found FastRTPS: /opt/ros/humble/include  
+[14.894s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[15.219s] -- Found rclcpp_components: 16.0.1 (/opt/ros/humble/share/rclcpp_components/cmake)
+[15.613s] -- Found composition: 0.20.2 (/opt/ros/humble/share/composition/cmake)
+[15.619s] -- Found geometry_msgs: 4.2.2 (/opt/ros/humble/share/geometry_msgs/cmake)
+[15.702s] -- Found ament_lint_auto: 0.12.4 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[15.870s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[15.870s] -- Configured cppcheck include dirs: /home/user/ros2_ws/src/my_components/include
+[15.870s] -- Configured cppcheck exclude dirs and/or files: 
+[15.872s] -- Added test 'lint_cmake' to check CMake code style
+[15.875s] -- Added test 'uncrustify' to check C / C++ code style
+[15.875s] -- Configured uncrustify additional arguments: 
+[15.877s] -- Added test 'xmllint' to check XML markup files
+[15.881s] -- Configuring done
+[15.894s] -- Generating done
+[15.896s] -- Build files have been written to: /home/user/ros2_ws/build/my_components
+[15.908s] Invoked command in '/home/user/ros2_ws/build/my_components' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake /home/user/ros2_ws/src/my_components -DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/my_components
+[15.912s] Invoking command in '/home/user/ros2_ws/build/my_components': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/my_components -- -j8 -l8
+[15.994s] [ 50%] [32mBuilding CXX object CMakeFiles/moverobot_component.dir/src/moverobot_component.cpp.o[0m
+[32.447s] [100%] [32m[1mLinking CXX shared library libmoverobot_component.so[0m
+[32.922s] [100%] Built target moverobot_component
+[32.937s] Invoked command in '/home/user/ros2_ws/build/my_components' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --build /home/user/ros2_ws/build/my_components -- -j8 -l8
+[33.008s] Invoking command in '/home/user/ros2_ws/build/my_components': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/my_components
+[33.022s] -- Install configuration: ""
+[33.023s] -- Installing: /home/user/ros2_ws/install/my_components/lib/libmoverobot_component.so
+[33.024s] -- Set runtime path of "/home/user/ros2_ws/install/my_components/lib/libmoverobot_component.so" to ""
+[33.024s] -- Installing: /home/user/ros2_ws/install/my_components/share/ament_index/resource_index/package_run_dependencies/my_components
+[33.027s] -- Installing: /home/user/ros2_ws/install/my_components/share/ament_index/resource_index/parent_prefix_path/my_components
+[33.027s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/environment/ament_prefix_path.sh
+[33.027s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/environment/ament_prefix_path.dsv
+[33.027s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/environment/path.sh
+[33.027s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/environment/path.dsv
+[33.028s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/local_setup.bash
+[33.028s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/local_setup.sh
+[33.028s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/local_setup.zsh
+[33.028s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/local_setup.dsv
+[33.029s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/package.dsv
+[33.029s] -- Installing: /home/user/ros2_ws/install/my_components/share/ament_index/resource_index/packages/my_components
+[33.029s] -- Installing: /home/user/ros2_ws/install/my_components/share/ament_index/resource_index/rclcpp_components/my_components
+[33.029s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/cmake/my_componentsConfig.cmake
+[33.030s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/cmake/my_componentsConfig-version.cmake
+[33.030s] -- Installing: /home/user/ros2_ws/install/my_components/share/my_components/package.xml
+[33.032s] Invoked command in '/home/user/ros2_ws/build/my_components' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble _=/usr/bin/env /usr/bin/cmake --install /home/user/ros2_ws/build/my_components

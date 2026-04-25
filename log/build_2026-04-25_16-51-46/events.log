@@ -1,0 +1,404 @@
+[0.000000] (-) TimerEvent: {}
+[0.002062] (my_components) JobQueued: {'identifier': 'my_components', 'dependencies': OrderedDict()}
+[0.002995] (my_components) JobStarted: {'identifier': 'my_components'}
+[0.062429] (my_components) JobProgress: {'identifier': 'my_components', 'progress': 'cmake'}
+[0.170319] (my_components) Command: {'cmd': ['/usr/bin/cmake', '/home/user/ros2_ws/src/my_components', '-DCMAKE_INSTALL_PREFIX=/home/user/ros2_ws/install/my_components'], 'cwd': '/home/user/ros2_ws/build/my_components', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://1_simulation:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '1_xterm'), ('ROBOT_HOSTNAME', ''), ('PWD', '/home/user/ros2_ws/build/my_components'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/turtlebot3:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_simulations:/home/simulations/ros2_sims_ws/install/turtlebot3_navigation2:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs:/home/simulations/ros2_sims_ws/install/turtlebot3_gazebo:/home/simulations/ros2_sims_ws/install/turtlebot3_bringup:/home/simulations/ros2_sims_ws/install/turtlebot3_description:/home/simulations/ros2_sims_ws/install/turtlebot3_cartographer:/home/simulations/ros2_sims_ws/install/turtlebot3_as:/home/simulations/ros2_sims_ws/install/t3_action_msg:/home/simulations/ros2_sims_ws/install/services_pkg:/home/simulations/ros2_sims_ws/install/dynamixel_sdk:/opt/ros/humble'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/turtlebot3:/home/simulations/ros2_sims_ws/install/turtlebot3_simulations:/home/simulations/ros2_sims_ws/install/turtlebot3_navigation2:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs:/home/simulations/ros2_sims_ws/install/turtlebot3_gazebo:/home/simulations/ros2_sims_ws/install/turtlebot3_bringup:/home/simulations/ros2_sims_ws/install/turtlebot3_description:/home/simulations/ros2_sims_ws/install/turtlebot3_cartographer:/home/simulations/ros2_sims_ws/install/turtlebot3_as:/home/simulations/ros2_sims_ws/install/t3_action_msg:/home/simulations/ros2_sims_ws/install/dynamixel_sdk:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/t3_action_msg/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/services_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '1_simulation'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://1_simulation:11311'), ('ROS_HOSTNAME', '1_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs/lib:/home/simulations/ros2_sims_ws/install/t3_action_msg/lib:/home/simulations/ros2_sims_ws/install/dynamixel_sdk/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '0'), ('SLOT_PREFIX', '59e11476-7768-4f21-ae0d-8857c5f2925c'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25242'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user/ros2_ws'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20001'), ('_', '/usr/bin/env')]), 'shell': False}
+[0.173162] (-) TimerEvent: {}
+[0.273468] (-) TimerEvent: {}
+[0.373797] (-) TimerEvent: {}
+[0.474168] (-) TimerEvent: {}
+[0.574540] (-) TimerEvent: {}
+[0.674891] (-) TimerEvent: {}
+[0.775404] (-) TimerEvent: {}
+[0.875770] (-) TimerEvent: {}
+[0.976524] (-) TimerEvent: {}
+[1.076897] (-) TimerEvent: {}
+[1.177225] (-) TimerEvent: {}
+[1.277612] (-) TimerEvent: {}
+[1.377986] (-) TimerEvent: {}
+[1.478339] (-) TimerEvent: {}
+[1.578732] (-) TimerEvent: {}
+[1.679117] (-) TimerEvent: {}
+[1.779461] (-) TimerEvent: {}
+[1.879919] (-) TimerEvent: {}
+[1.980310] (-) TimerEvent: {}
+[2.080698] (-) TimerEvent: {}
+[2.181109] (-) TimerEvent: {}
+[2.281520] (-) TimerEvent: {}
+[2.382087] (-) TimerEvent: {}
+[2.482484] (-) TimerEvent: {}
+[2.582885] (-) TimerEvent: {}
+[2.683226] (-) TimerEvent: {}
+[2.783626] (-) TimerEvent: {}
+[2.884007] (-) TimerEvent: {}
+[2.984348] (-) TimerEvent: {}
+[3.084727] (-) TimerEvent: {}
+[3.185066] (-) TimerEvent: {}
+[3.285491] (-) TimerEvent: {}
+[3.385888] (-) TimerEvent: {}
+[3.486275] (-) TimerEvent: {}
+[3.586613] (-) TimerEvent: {}
+[3.687000] (-) TimerEvent: {}
+[3.787381] (-) TimerEvent: {}
+[3.887737] (-) TimerEvent: {}
+[3.988170] (-) TimerEvent: {}
+[4.088998] (-) TimerEvent: {}
+[4.189369] (-) TimerEvent: {}
+[4.289764] (-) TimerEvent: {}
+[4.390145] (-) TimerEvent: {}
+[4.490497] (-) TimerEvent: {}
+[4.590891] (-) TimerEvent: {}
+[4.691803] (-) TimerEvent: {}
+[4.792154] (-) TimerEvent: {}
+[4.892561] (-) TimerEvent: {}
+[4.992954] (-) TimerEvent: {}
+[5.093330] (-) TimerEvent: {}
+[5.194219] (-) TimerEvent: {}
+[5.294608] (-) TimerEvent: {}
+[5.394985] (-) TimerEvent: {}
+[5.495334] (-) TimerEvent: {}
+[5.595703] (-) TimerEvent: {}
+[5.696612] (-) TimerEvent: {}
+[5.797003] (-) TimerEvent: {}
+[5.897354] (-) TimerEvent: {}
+[5.997723] (-) TimerEvent: {}
+[6.098032] (-) TimerEvent: {}
+[6.198427] (-) TimerEvent: {}
+[6.298793] (-) TimerEvent: {}
+[6.399156] (-) TimerEvent: {}
+[6.499553] (-) TimerEvent: {}
+[6.599952] (-) TimerEvent: {}
+[6.700327] (-) TimerEvent: {}
+[6.800722] (-) TimerEvent: {}
+[6.901508] (-) TimerEvent: {}
+[7.001860] (-) TimerEvent: {}
+[7.102265] (-) TimerEvent: {}
+[7.202643] (-) TimerEvent: {}
+[7.302972] (-) TimerEvent: {}
+[7.403366] (-) TimerEvent: {}
+[7.503756] (-) TimerEvent: {}
+[7.604130] (-) TimerEvent: {}
+[7.705278] (-) TimerEvent: {}
+[7.805683] (-) TimerEvent: {}
+[7.906013] (-) TimerEvent: {}
+[8.006367] (-) TimerEvent: {}
+[8.093381] (my_components) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.2.0\n'}
+[8.106478] (-) TimerEvent: {}
+[8.206801] (-) TimerEvent: {}
+[8.307197] (-) TimerEvent: {}
+[8.407544] (-) TimerEvent: {}
+[8.507883] (-) TimerEvent: {}
+[8.608314] (-) TimerEvent: {}
+[8.709001] (-) TimerEvent: {}
+[8.809345] (-) TimerEvent: {}
+[8.909751] (-) TimerEvent: {}
+[9.010120] (-) TimerEvent: {}
+[9.110465] (-) TimerEvent: {}
+[9.210859] (-) TimerEvent: {}
+[9.311249] (-) TimerEvent: {}
+[9.411605] (-) TimerEvent: {}
+[9.511978] (-) TimerEvent: {}
+[9.612322] (-) TimerEvent: {}
+[9.712737] (-) TimerEvent: {}
+[9.813108] (-) TimerEvent: {}
+[9.913461] (-) TimerEvent: {}
+[10.013848] (-) TimerEvent: {}
+[10.114226] (-) TimerEvent: {}
+[10.214565] (-) TimerEvent: {}
+[10.315016] (-) TimerEvent: {}
+[10.415350] (-) TimerEvent: {}
+[10.515744] (-) TimerEvent: {}
+[10.616122] (-) TimerEvent: {}
+[10.716482] (-) TimerEvent: {}
+[10.816874] (-) TimerEvent: {}
+[10.917311] (-) TimerEvent: {}
+[11.017651] (-) TimerEvent: {}
+[11.117992] (-) TimerEvent: {}
+[11.218406] (-) TimerEvent: {}
+[11.319049] (-) TimerEvent: {}
+[11.417444] (my_components) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.2.0\n'}
+[11.419150] (-) TimerEvent: {}
+[11.437858] (my_components) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[11.519291] (-) TimerEvent: {}
+[11.619667] (-) TimerEvent: {}
+[11.719995] (-) TimerEvent: {}
+[11.820428] (-) TimerEvent: {}
+[11.871462] (my_components) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[11.879202] (my_components) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[11.880076] (my_components) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[11.881962] (my_components) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[11.891732] (my_components) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[11.920552] (-) TimerEvent: {}
+[12.021333] (-) TimerEvent: {}
+[12.121731] (-) TimerEvent: {}
+[12.178042] (my_components) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[12.187923] (my_components) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[12.188168] (my_components) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[12.189429] (my_components) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[12.199742] (my_components) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.2 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[12.221844] (-) TimerEvent: {}
+[12.322279] (-) TimerEvent: {}
+[12.422614] (-) TimerEvent: {}
+[12.467161] (my_components) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3.10 (found version "3.10.6") found components: Interpreter \n'}
+[12.522716] (-) TimerEvent: {}
+[12.623045] (-) TimerEvent: {}
+[12.723475] (-) TimerEvent: {}
+[12.800339] (my_components) StdoutLine: {'line': b'-- Found rclcpp: 16.0.1 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[12.823634] (-) TimerEvent: {}
+[12.924007] (-) TimerEvent: {}
+[13.024393] (-) TimerEvent: {}
+[13.124753] (-) TimerEvent: {}
+[13.145766] (my_components) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.3 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[13.165572] (my_components) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.3 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[13.224887] (-) TimerEvent: {}
+[13.274967] (my_components) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.3 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[13.316057] (my_components) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[13.325021] (-) TimerEvent: {}
+[13.381283] (my_components) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[13.425155] (-) TimerEvent: {}
+[13.525579] (-) TimerEvent: {}
+[13.625943] (-) TimerEvent: {}
+[13.726256] (-) TimerEvent: {}
+[13.785855] (my_components) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.0 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[13.795745] (my_components) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.1 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[13.826370] (-) TimerEvent: {}
+[13.926680] (-) TimerEvent: {}
+[14.027019] (-) TimerEvent: {}
+[14.127407] (-) TimerEvent: {}
+[14.227768] (-) TimerEvent: {}
+[14.328185] (-) TimerEvent: {}
+[14.428574] (-) TimerEvent: {}
+[14.528986] (-) TimerEvent: {}
+[14.629352] (-) TimerEvent: {}
+[14.729758] (-) TimerEvent: {}
+[14.740607] (my_components) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[14.796851] (my_components) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[14.829874] (-) TimerEvent: {}
+[14.896962] (my_components) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[14.930021] (-) TimerEvent: {}
+[15.030372] (-) TimerEvent: {}
+[15.130693] (-) TimerEvent: {}
+[15.221654] (my_components) StdoutLine: {'line': b'-- Found rclcpp_components: 16.0.1 (/opt/ros/humble/share/rclcpp_components/cmake)\n'}
+[15.230825] (-) TimerEvent: {}
+[15.331754] (-) TimerEvent: {}
+[15.432140] (-) TimerEvent: {}
+[15.532479] (-) TimerEvent: {}
+[15.616253] (my_components) StdoutLine: {'line': b'-- Found composition: 0.20.2 (/opt/ros/humble/share/composition/cmake)\n'}
+[15.621702] (my_components) StdoutLine: {'line': b'-- Found geometry_msgs: 4.2.2 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[15.632576] (-) TimerEvent: {}
+[15.704920] (my_components) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.4 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[15.732703] (-) TimerEvent: {}
+[15.833075] (-) TimerEvent: {}
+[15.872376] (my_components) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[15.872709] (my_components) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/user/ros2_ws/src/my_components/include\n'}
+[15.872823] (my_components) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[15.875092] (my_components) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[15.878051] (my_components) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[15.878256] (my_components) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[15.879445] (my_components) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[15.883760] (my_components) StdoutLine: {'line': b'-- Configuring done\n'}
+[15.897197] (my_components) StdoutLine: {'line': b'-- Generating done\n'}
+[15.898898] (my_components) StdoutLine: {'line': b'-- Build files have been written to: /home/user/ros2_ws/build/my_components\n'}
+[15.911177] (my_components) CommandEnded: {'returncode': 0}
+[15.912122] (my_components) JobProgress: {'identifier': 'my_components', 'progress': 'build'}
+[15.913605] (my_components) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/user/ros2_ws/build/my_components', '--', '-j8', '-l8'], 'cwd': '/home/user/ros2_ws/build/my_components', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://1_simulation:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '1_xterm'), ('ROBOT_HOSTNAME', ''), ('PWD', '/home/user/ros2_ws/build/my_components'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/turtlebot3:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_simulations:/home/simulations/ros2_sims_ws/install/turtlebot3_navigation2:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs:/home/simulations/ros2_sims_ws/install/turtlebot3_gazebo:/home/simulations/ros2_sims_ws/install/turtlebot3_bringup:/home/simulations/ros2_sims_ws/install/turtlebot3_description:/home/simulations/ros2_sims_ws/install/turtlebot3_cartographer:/home/simulations/ros2_sims_ws/install/turtlebot3_as:/home/simulations/ros2_sims_ws/install/t3_action_msg:/home/simulations/ros2_sims_ws/install/services_pkg:/home/simulations/ros2_sims_ws/install/dynamixel_sdk:/opt/ros/humble'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/turtlebot3:/home/simulations/ros2_sims_ws/install/turtlebot3_simulations:/home/simulations/ros2_sims_ws/install/turtlebot3_navigation2:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs:/home/simulations/ros2_sims_ws/install/turtlebot3_gazebo:/home/simulations/ros2_sims_ws/install/turtlebot3_bringup:/home/simulations/ros2_sims_ws/install/turtlebot3_description:/home/simulations/ros2_sims_ws/install/turtlebot3_cartographer:/home/simulations/ros2_sims_ws/install/turtlebot3_as:/home/simulations/ros2_sims_ws/install/t3_action_msg:/home/simulations/ros2_sims_ws/install/dynamixel_sdk:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/t3_action_msg/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/services_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '1_simulation'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://1_simulation:11311'), ('ROS_HOSTNAME', '1_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs/lib:/home/simulations/ros2_sims_ws/install/t3_action_msg/lib:/home/simulations/ros2_sims_ws/install/dynamixel_sdk/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '0'), ('SLOT_PREFIX', '59e11476-7768-4f21-ae0d-8857c5f2925c'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25242'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user/ros2_ws'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20001'), ('_', '/usr/bin/env')]), 'shell': False}
+[15.933204] (-) TimerEvent: {}
+[15.996928] (my_components) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/moverobot_component.dir/src/moverobot_component.cpp.o\x1b[0m\n'}
+[16.033330] (-) TimerEvent: {}
+[16.134055] (-) TimerEvent: {}
+[16.234489] (-) TimerEvent: {}
+[16.334864] (-) TimerEvent: {}
+[16.435261] (-) TimerEvent: {}
+[16.535624] (-) TimerEvent: {}
+[16.635976] (-) TimerEvent: {}
+[16.736341] (-) TimerEvent: {}
+[16.836732] (-) TimerEvent: {}
+[16.937091] (-) TimerEvent: {}
+[17.037470] (-) TimerEvent: {}
+[17.137854] (-) TimerEvent: {}
+[17.238226] (-) TimerEvent: {}
+[17.338555] (-) TimerEvent: {}
+[17.438948] (-) TimerEvent: {}
+[17.539328] (-) TimerEvent: {}
+[17.639666] (-) TimerEvent: {}
+[17.740060] (-) TimerEvent: {}
+[17.840451] (-) TimerEvent: {}
+[17.940796] (-) TimerEvent: {}
+[18.041725] (-) TimerEvent: {}
+[18.142100] (-) TimerEvent: {}
+[18.242491] (-) TimerEvent: {}
+[18.342895] (-) TimerEvent: {}
+[18.443277] (-) TimerEvent: {}
+[18.544147] (-) TimerEvent: {}
+[18.644583] (-) TimerEvent: {}
+[18.744981] (-) TimerEvent: {}
+[18.845334] (-) TimerEvent: {}
+[18.945734] (-) TimerEvent: {}
+[19.046124] (-) TimerEvent: {}
+[19.146496] (-) TimerEvent: {}
+[19.246870] (-) TimerEvent: {}
+[19.347237] (-) TimerEvent: {}
+[19.447670] (-) TimerEvent: {}
+[19.548039] (-) TimerEvent: {}
+[19.648387] (-) TimerEvent: {}
+[19.748785] (-) TimerEvent: {}
+[19.849173] (-) TimerEvent: {}
+[19.949603] (-) TimerEvent: {}
+[20.049996] (-) TimerEvent: {}
+[20.150402] (-) TimerEvent: {}
+[20.250798] (-) TimerEvent: {}
+[20.351746] (-) TimerEvent: {}
+[20.452109] (-) TimerEvent: {}
+[20.552427] (-) TimerEvent: {}
+[20.652811] (-) TimerEvent: {}
+[20.753221] (-) TimerEvent: {}
+[20.853567] (-) TimerEvent: {}
+[20.953954] (-) TimerEvent: {}
+[21.054367] (-) TimerEvent: {}
+[21.154739] (-) TimerEvent: {}
+[21.255095] (-) TimerEvent: {}
+[21.355436] (-) TimerEvent: {}
+[21.455812] (-) TimerEvent: {}
+[21.556192] (-) TimerEvent: {}
+[21.656564] (-) TimerEvent: {}
+[21.757181] (-) TimerEvent: {}
+[21.857595] (-) TimerEvent: {}
+[21.957925] (-) TimerEvent: {}
+[22.058333] (-) TimerEvent: {}
+[22.158775] (-) TimerEvent: {}
+[22.259130] (-) TimerEvent: {}
+[22.359523] (-) TimerEvent: {}
+[22.459945] (-) TimerEvent: {}
+[22.560337] (-) TimerEvent: {}
+[22.660736] (-) TimerEvent: {}
+[22.761158] (-) TimerEvent: {}
+[22.861570] (-) TimerEvent: {}
+[22.961947] (-) TimerEvent: {}
+[23.062281] (-) TimerEvent: {}
+[23.163571] (-) TimerEvent: {}
+[23.263950] (-) TimerEvent: {}
+[23.364321] (-) TimerEvent: {}
+[23.464704] (-) TimerEvent: {}
+[23.565115] (-) TimerEvent: {}
+[23.665594] (-) TimerEvent: {}
+[23.765941] (-) TimerEvent: {}
+[23.866568] (-) TimerEvent: {}
+[23.966968] (-) TimerEvent: {}
+[24.067378] (-) TimerEvent: {}
+[24.167765] (-) TimerEvent: {}
+[24.268169] (-) TimerEvent: {}
+[24.369041] (-) TimerEvent: {}
+[24.469398] (-) TimerEvent: {}
+[24.569776] (-) TimerEvent: {}
+[24.670132] (-) TimerEvent: {}
+[24.770462] (-) TimerEvent: {}
+[24.871316] (-) TimerEvent: {}
+[24.971676] (-) TimerEvent: {}
+[25.072045] (-) TimerEvent: {}
+[25.172681] (-) TimerEvent: {}
+[25.273035] (-) TimerEvent: {}
+[25.373465] (-) TimerEvent: {}
+[25.473848] (-) TimerEvent: {}
+[25.574240] (-) TimerEvent: {}
+[25.674646] (-) TimerEvent: {}
+[25.775018] (-) TimerEvent: {}
+[25.875342] (-) TimerEvent: {}
+[25.975720] (-) TimerEvent: {}
+[26.076076] (-) TimerEvent: {}
+[26.177499] (-) TimerEvent: {}
+[26.277855] (-) TimerEvent: {}
+[26.378259] (-) TimerEvent: {}
+[26.478645] (-) TimerEvent: {}
+[26.578976] (-) TimerEvent: {}
+[26.679392] (-) TimerEvent: {}
+[26.779983] (-) TimerEvent: {}
+[26.880399] (-) TimerEvent: {}
+[26.980751] (-) TimerEvent: {}
+[27.081163] (-) TimerEvent: {}
+[27.181564] (-) TimerEvent: {}
+[27.281902] (-) TimerEvent: {}
+[27.382304] (-) TimerEvent: {}
+[27.482679] (-) TimerEvent: {}
+[27.583081] (-) TimerEvent: {}
+[27.683405] (-) TimerEvent: {}
+[27.783745] (-) TimerEvent: {}
+[27.884085] (-) TimerEvent: {}
+[27.984501] (-) TimerEvent: {}
+[28.084853] (-) TimerEvent: {}
+[28.185205] (-) TimerEvent: {}
+[28.285538] (-) TimerEvent: {}
+[28.385900] (-) TimerEvent: {}
+[28.486568] (-) TimerEvent: {}
+[28.586994] (-) TimerEvent: {}
+[28.687348] (-) TimerEvent: {}
+[28.787730] (-) TimerEvent: {}
+[28.888092] (-) TimerEvent: {}
+[28.988824] (-) TimerEvent: {}
+[29.089217] (-) TimerEvent: {}
+[29.189637] (-) TimerEvent: {}
+[29.290046] (-) TimerEvent: {}
+[29.390474] (-) TimerEvent: {}
+[29.491211] (-) TimerEvent: {}
+[29.591631] (-) TimerEvent: {}
+[29.692041] (-) TimerEvent: {}
+[29.792473] (-) TimerEvent: {}
+[29.892879] (-) TimerEvent: {}
+[29.993325] (-) TimerEvent: {}
+[30.093728] (-) TimerEvent: {}
+[30.194115] (-) TimerEvent: {}
+[30.294459] (-) TimerEvent: {}
+[30.395011] (-) TimerEvent: {}
+[30.495395] (-) TimerEvent: {}
+[30.595775] (-) TimerEvent: {}
+[30.696159] (-) TimerEvent: {}
+[30.796528] (-) TimerEvent: {}
+[30.896860] (-) TimerEvent: {}
+[30.997214] (-) TimerEvent: {}
+[31.097553] (-) TimerEvent: {}
+[31.197930] (-) TimerEvent: {}
+[31.298306] (-) TimerEvent: {}
+[31.399204] (-) TimerEvent: {}
+[31.499575] (-) TimerEvent: {}
+[31.599930] (-) TimerEvent: {}
+[31.700371] (-) TimerEvent: {}
+[31.800790] (-) TimerEvent: {}
+[31.901244] (-) TimerEvent: {}
+[32.001659] (-) TimerEvent: {}
+[32.104231] (-) TimerEvent: {}
+[32.204611] (-) TimerEvent: {}
+[32.304994] (-) TimerEvent: {}
+[32.406022] (-) TimerEvent: {}
+[32.450188] (my_components) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libmoverobot_component.so\x1b[0m\n'}
+[32.506146] (-) TimerEvent: {}
+[32.606498] (-) TimerEvent: {}
+[32.706866] (-) TimerEvent: {}
+[32.807223] (-) TimerEvent: {}
+[32.907653] (-) TimerEvent: {}
+[32.925068] (my_components) StdoutLine: {'line': b'[100%] Built target moverobot_component\n'}
+[32.939208] (my_components) CommandEnded: {'returncode': 0}
+[32.995868] (my_components) JobProgress: {'identifier': 'my_components', 'progress': 'install'}
+[33.007767] (-) TimerEvent: {}
+[33.010040] (my_components) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/user/ros2_ws/build/my_components'], 'cwd': '/home/user/ros2_ws/build/my_components', 'env': OrderedDict([('ROS_VERSION', '2'), ('NVIDIA_VISIBLE_DEVICES', 'all'), ('GAZEBO_MASTER_URI', 'http://1_simulation:11345'), ('ROS_PYTHON_VERSION', '3'), ('HOSTNAME', '1_xterm'), ('ROBOT_HOSTNAME', ''), ('PWD', '/home/user/ros2_ws/build/my_components'), ('PORT', '4000'), ('NVIDIA_DRIVER_CAPABILITIES', 'all'), ('ROS_IP', ''), ('HOME', '/home/user'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('LANG', 'en_US.UTF-8'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('AMENT_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/turtlebot3:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_simulations:/home/simulations/ros2_sims_ws/install/turtlebot3_navigation2:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs:/home/simulations/ros2_sims_ws/install/turtlebot3_gazebo:/home/simulations/ros2_sims_ws/install/turtlebot3_bringup:/home/simulations/ros2_sims_ws/install/turtlebot3_description:/home/simulations/ros2_sims_ws/install/turtlebot3_cartographer:/home/simulations/ros2_sims_ws/install/turtlebot3_as:/home/simulations/ros2_sims_ws/install/t3_action_msg:/home/simulations/ros2_sims_ws/install/services_pkg:/home/simulations/ros2_sims_ws/install/dynamixel_sdk:/opt/ros/humble'), ('CMAKE_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install/turtlebot3:/home/simulations/ros2_sims_ws/install/turtlebot3_simulations:/home/simulations/ros2_sims_ws/install/turtlebot3_navigation2:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs:/home/simulations/ros2_sims_ws/install/turtlebot3_gazebo:/home/simulations/ros2_sims_ws/install/turtlebot3_bringup:/home/simulations/ros2_sims_ws/install/turtlebot3_description:/home/simulations/ros2_sims_ws/install/turtlebot3_cartographer:/home/simulations/ros2_sims_ws/install/turtlebot3_as:/home/simulations/ros2_sims_ws/install/t3_action_msg:/home/simulations/ros2_sims_ws/install/dynamixel_sdk:/home/simulations/ros2_sims_ws/install/turtlebot3_teleop:/home/simulations/ros2_sims_ws/install/turtlebot3_example:/home/simulations/ros2_sims_ws/install/services_pkg:/opt/ros/humble'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:/usr/share/gazebo'), ('COLCON_PREFIX_PATH', '/home/simulations/ros2_sims_ws/install:/home/user/ros2_ws/install'), ('GAZEBO_MASTER_PORT', '11345'), ('NVM_DIR', '/usr/local/share/shell/.nvm'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('PYTHONPATH', '/home/simulations/ros2_sims_ws/install/turtlebot3_teleop/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/turtlebot3_example/lib/python3.10/site-packages:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/t3_action_msg/local/lib/python3.10/dist-packages:/home/simulations/ros2_sims_ws/install/services_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages:/home/simulations/public_sim_ws/src/all/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/ros_basics_examples/python_course_class:/home/simulations/public_sim_ws/src/all/kinematics_course_utils/kinematics'), ('COLCON', '1'), ('TERM', 'xterm-color'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('SNAPCRAFT_BUILD_ENVIRONMENT', 'host'), ('GAZEBO_MASTER_HOSTNAME', '1_simulation'), ('DISPLAY', ':1'), ('SHLVL', '2'), ('NVM_CD_FLAGS', ''), ('ROS_MASTER_URI', 'http://1_simulation:11311'), ('ROS_HOSTNAME', '1_xterm'), ('LD_LIBRARY_PATH', '/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib:/home/simulations/ros2_sims_ws/install/turtlebot3_msgs/lib:/home/simulations/ros2_sims_ws/install/t3_action_msg/lib:/home/simulations/ros2_sims_ws/install/dynamixel_sdk/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-10.2/lib64:/home/user/.catkin_ws_python3/src/TensorRT-7.0.0.11/lib::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ROS_LOCALHOST_ONLY', '0'), ('SLOT_SHELL_START_ID', '0'), ('SLOT_PREFIX', '59e11476-7768-4f21-ae0d-8857c5f2925c'), ('LC_ALL', 'C'), ('SOURCE_ROS1_WS', ''), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:/usr/share/gazebo-9/models:/usr/share/gazebo/models_robox'), ('SLOT_JENKINS_PORT', '25242'), ('SLOT_SYSTEMD', 'False'), ('PATH', '/opt/ros/humble/bin:/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/home/user/.cargo/bin:/home/user/.cargo/bin'), ('SELECTED_ROS_DISTRO', 'humble'), ('NVM_BIN', '/usr/local/share/shell/.nvm/versions/node/v8.17.0/bin'), ('NODE_VERSION', 'v8.17.0'), ('DEBIAN_FRONTEND', 'noninteractive'), ('ROS_DISTRO', 'humble'), ('GAZEBO_VERBOSE', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('OLDPWD', '/home/user/ros2_ws'), ('SOURCE_ROS2_WS', 'True'), ('SLOT_ROSBRIDGE_PORT', '20001'), ('_', '/usr/bin/env')]), 'shell': False}
+[33.025274] (my_components) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[33.025532] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/lib/libmoverobot_component.so\n'}
+[33.026543] (my_components) StdoutLine: {'line': b'-- Set runtime path of "/home/user/ros2_ws/install/my_components/lib/libmoverobot_component.so" to ""\n'}
+[33.026770] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/ament_index/resource_index/package_run_dependencies/my_components\n'}
+[33.029588] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/ament_index/resource_index/parent_prefix_path/my_components\n'}
+[33.029858] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/environment/ament_prefix_path.sh\n'}
+[33.030066] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/environment/ament_prefix_path.dsv\n'}
+[33.030242] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/environment/path.sh\n'}
+[33.030432] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/environment/path.dsv\n'}
+[33.030645] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/local_setup.bash\n'}
+[33.030859] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/local_setup.sh\n'}
+[33.031078] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/local_setup.zsh\n'}
+[33.031294] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/local_setup.dsv\n'}
+[33.031496] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/package.dsv\n'}
+[33.031783] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/ament_index/resource_index/packages/my_components\n'}
+[33.032047] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/ament_index/resource_index/rclcpp_components/my_components\n'}
+[33.032347] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/cmake/my_componentsConfig.cmake\n'}
+[33.032540] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/cmake/my_componentsConfig-version.cmake\n'}
+[33.032789] (my_components) StdoutLine: {'line': b'-- Installing: /home/user/ros2_ws/install/my_components/share/my_components/package.xml\n'}
+[33.034819] (my_components) CommandEnded: {'returncode': 0}
+[33.107871] (-) TimerEvent: {}
+[33.135772] (my_components) JobEnded: {'identifier': 'my_components', 'rc': 0}
+[33.136832] (-) EventReactorShutdown: {}
